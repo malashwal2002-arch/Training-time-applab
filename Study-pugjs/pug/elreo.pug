@@ -1,0 +1,38 @@
+doctype html 
+html 
+    head 
+        title pug website
+        include ../includes/style.pug
+    
+    body 
+        //- include ../includes/header
+        // section one 
+        //- section one ( not only in pug display)  
+        //
+            Testing Comments 
+            Second Line Comment 
+        //-
+            Testing Comments 
+            Second Line Comment 
+        section
+            h1 Mohammed
+            p Mohammed
+            ul
+              li mo
+              li sa
+              li qr
+            p: img
+        // section second 
+        //- section second ( not only in pug display )
+        section.section2 
+            input.btn.white-color-50(type="button", value="")
+            p Mohammed Mohsen Alashwal 
+                strong UI dev
+            p I love 
+                b pugjs
+                | And
+                b Sass
+
+
+        //- include ../includes/footer
+

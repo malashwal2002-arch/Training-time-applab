@@ -1,0 +1,76 @@
+header
+  .container-fluid
+    nav.navbar.navbar-expand-lg
+      .container-fluid
+        a.navbar-brand(href='#')
+          img(src='../assets/MC_Logo_RGB-01 3.png', alt='')
+        button.navbar-toggler(
+          type='button',
+          data-bs-toggle='collapse',
+          data-bs-target='#navbarSupportedContent',
+          aria-controls='navbarSupportedContent',
+          aria-expanded='false',
+          aria-label='Toggle navigation'
+        )
+          span.navbar-toggler-icon
+
+        #navbarSupportedContent.collapse.navbar-collapse
+          ul.navbar-nav.ms-auto.justify-content-between.align-items-lg-center
+
+            li.nav-item
+              a.nav-link.active(aria-current='page', href='#') Why Qatar
+
+            li.nav-item.dropdown
+              a.nav-link(href='#', role='button', data-bs-toggle='dropdown', aria-expanded='false')
+                | About Us 
+                img(src='../assets/arrow-icon.png', alt='')
+              ul.dropdown-menu
+                li: a.dropdown-item(href='#') Action
+                li: a.dropdown-item(href='#') Another action
+
+            li.nav-item.dropdown
+              a.nav-link(href='#', role='button', data-bs-toggle='dropdown', aria-expanded='false')
+                | What we Offer 
+                img(src='../assets/arrow-icon.png', alt='')
+              ul.dropdown-menu
+                li: a.dropdown-item(href='#') Action
+                li: a.dropdown-item(href='#') Another action
+
+            li.nav-item.dropdown
+              a.nav-link(href='#', role='button', data-bs-toggle='dropdown', aria-expanded='false')
+                | Media Center 
+                img(src='../assets/arrow-icon.png', alt='')
+              ul.dropdown-menu
+                li: a.dropdown-item(href='#') Action
+                li: a.dropdown-item(href='#') Another action
+
+            li.nav-item
+              a.nav-link.active(aria-current='page', href='#') Why Qatar
+
+            li.nav-item
+              a.nav-link.active(aria-current='page', href='#') Success Stories
+
+            li.nav-item.dropdown
+              a.nav-link(href='#', role='button', data-bs-toggle='dropdown', aria-expanded='false')
+                | Connect 
+                img(src='../assets/arrow-icon.png', alt='')
+              ul.dropdown-menu
+                li: a.dropdown-item(href='#') Action
+                li: a.dropdown-item(href='#') Another action
+
+          .buttens-header.d-flex.justify-content-center
+
+            button.language-option.dropdown
+              a.nav-link.p-2(href='#', role='button', data-bs-toggle='dropdown', aria-expanded='false')
+                img.flag-qatar(src='../assets/Qatar-flag.png')
+                |  العربية 
+                img.arrow-option(src='../assets/arrow-icon.png')
+              ul.dropdown-menu
+                li: a.dropdown-item(href='./index.html') English
+                li: a.dropdown-item(dir='rtl', href='./index -ar.html') العربية
+
+            button.search-icon
+              a.nav-link.active.search-icon.p-2(aria-current='page', href='#')
+                img(src='../assets/Search-icon.png')
+
+            button.start-button-header.start-btn Start a Business
